@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.1.1",
-  "versionCode": 10101,
+  "version": "1.2.0",
+  "versionCode": 10200,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.1.1/EInkToan-1.1.1.apk",
-    "sha256": "d0ba3d36dfbbf65ac166aa5e6319a175a4d3654cba0e7928cc527a6c54e18f27",
-    "size": 4698206
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.0/EInkToan-1.2.0.apk",
+    "sha256": "dcf19f69daa4c627054098c759e0def85dd52e9a25de92e45836b751b03f073c",
+    "size": 4708366
   },
-  "notes": "Sửa prompt: phương sai giữ 6 chữ số thập phân trước khi lấy căn (tránh sai số, vd. σ_min = 14,77%), không đặt ký hiệu phụ trùng ký hiệu chuẩn. Chia trang: không để 1 dòng lẻ của đoạn văn ở đầu/cuối trang; bảng nhỏ không bị tách; bảng dài lặp lại hàng tiêu đề ở trang sau.",
-  "publishedAt": "2026-11-27T09:54:40.713Z"
+  "notes": "EPUB sách ảnh (mặc định): cả bài 1 file, công thức đủ 100%, có mục lục theo từng câu/bài, đạt chuẩn EPUBCheck. Công thức trong dòng cỡ lớn (phân số, Σ, ∫, lim có cận trên–dưới). Chia trang tốt hơn: bảng cỡ vừa không bị tách, tiêu đề + dòng dẫn đi cùng công thức, lặp tiêu đề bảng dài. Không tràn lề trong danh sách/trích dẫn. Cập nhật không làm đứt kết nối máy đọc. Xem trang phóng to, gửi lại file lỗi, tên file có ngày.",
+  "publishedAt": "2026-11-27T11:06:13.564Z"
 }
