@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.1.0",
-  "versionCode": 10100,
+  "version": "1.1.1",
+  "versionCode": 10101,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.1.0/EInkToan-1.1.0.apk",
-    "sha256": "86e80daf758fa0c4bb9f223bbee2fb769aa1359fe1a649e6417e2d70908fdf3c",
-    "size": 4697546
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.1.1/EInkToan-1.1.1.apk",
+    "sha256": "d0ba3d36dfbbf65ac166aa5e6319a175a4d3654cba0e7928cc527a6c54e18f27",
+    "size": 4698206
   },
-  "notes": "Bản đầu tiên có tự cập nhật: mỗi lần mở app tự đối chiếu phiên bản và tải bản mới. Prompt Claude mới (giải đúng thứ tự câu, không chép đề). Định dạng XTCH/XTC/BMP/JPG, tự tìm máy đọc trong mạng Wi-Fi.",
-  "publishedAt": "2026-11-27T09:14:15.972Z"
+  "notes": "Sửa prompt: phương sai giữ 6 chữ số thập phân trước khi lấy căn (tránh sai số, vd. σ_min = 14,77%), không đặt ký hiệu phụ trùng ký hiệu chuẩn. Chia trang: không để 1 dòng lẻ của đoạn văn ở đầu/cuối trang; bảng nhỏ không bị tách; bảng dài lặp lại hàng tiêu đề ở trang sau.",
+  "publishedAt": "2026-11-27T09:54:40.713Z"
 }
