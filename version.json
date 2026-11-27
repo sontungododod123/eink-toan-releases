@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.2.1",
-  "versionCode": 10201,
+  "version": "1.2.2",
+  "versionCode": 10202,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.1/EInkToan-1.2.1.apk",
-    "sha256": "aad8c17a7e0da9f2ff9232bf4afdc3f929d9e6a14993d525181be6a8021b93c6",
-    "size": 4719230
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.2/EInkToan-1.2.2.apk",
+    "sha256": "23cad75c11d3b5491101d7dc11c647816f146811340dd0a1af3217c6fc92b112",
+    "size": 4719794
   },
-  "notes": "Vẽ hình: Claude viết khối ```chart (JSON), app tự vẽ đồ thị đen trắng vào trang PNG/EPUB (trục, đường, điểm, đường gióng, nhãn toán). Prompt mới bắt buộc vẽ đủ hình cho các ý yêu cầu vẽ. Hiện số phiên bản ở cuối màn hình.",
-  "publishedAt": "2026-11-27T11:46:49.901Z"
+  "notes": "Sửa lỗi gửi sang máy đọc dpReader (Metalio 4 Plus) báo 'Connection reset': app nay tự nhận diện dpReader qua /info và gửi sách EPUB đúng cách máy yêu cầu (PUT /upload?name=…). Cấu hình máy đọc lưu từ bản cũ sẽ tự được nhận diện lại ở lần gửi kế tiếp.",
+  "publishedAt": "2026-11-27T13:34:04.950Z"
 }
