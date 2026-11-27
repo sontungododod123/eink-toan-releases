@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.2.0",
-  "versionCode": 10200,
+  "version": "1.2.1",
+  "versionCode": 10201,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.0/EInkToan-1.2.0.apk",
-    "sha256": "dcf19f69daa4c627054098c759e0def85dd52e9a25de92e45836b751b03f073c",
-    "size": 4708366
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.1/EInkToan-1.2.1.apk",
+    "sha256": "aad8c17a7e0da9f2ff9232bf4afdc3f929d9e6a14993d525181be6a8021b93c6",
+    "size": 4719230
   },
-  "notes": "EPUB sách ảnh (mặc định): cả bài 1 file, công thức đủ 100%, có mục lục theo từng câu/bài, đạt chuẩn EPUBCheck. Công thức trong dòng cỡ lớn (phân số, Σ, ∫, lim có cận trên–dưới). Chia trang tốt hơn: bảng cỡ vừa không bị tách, tiêu đề + dòng dẫn đi cùng công thức, lặp tiêu đề bảng dài. Không tràn lề trong danh sách/trích dẫn. Cập nhật không làm đứt kết nối máy đọc. Xem trang phóng to, gửi lại file lỗi, tên file có ngày.",
-  "publishedAt": "2026-11-27T11:06:13.564Z"
+  "notes": "Vẽ hình: Claude viết khối ```chart (JSON), app tự vẽ đồ thị đen trắng vào trang PNG/EPUB (trục, đường, điểm, đường gióng, nhãn toán). Prompt mới bắt buộc vẽ đủ hình cho các ý yêu cầu vẽ. Hiện số phiên bản ở cuối màn hình.",
+  "publishedAt": "2026-11-27T11:46:49.901Z"
 }
