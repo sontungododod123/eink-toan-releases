@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.2.2",
-  "versionCode": 10202,
+  "version": "1.2.3",
+  "versionCode": 10203,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.2/EInkToan-1.2.2.apk",
-    "sha256": "23cad75c11d3b5491101d7dc11c647816f146811340dd0a1af3217c6fc92b112",
-    "size": 4719794
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.3/EInkToan-1.2.3.apk",
+    "sha256": "598c45553f6fb766703f61403581fe0faac7d95b9dae704b5554f20a3339f647",
+    "size": 4719862
   },
-  "notes": "Sửa lỗi gửi sang máy đọc dpReader (Metalio 4 Plus) báo 'Connection reset': app nay tự nhận diện dpReader qua /info và gửi sách EPUB đúng cách máy yêu cầu (PUT /upload?name=…). Cấu hình máy đọc lưu từ bản cũ sẽ tự được nhận diện lại ở lần gửi kế tiếp.",
-  "publishedAt": "2026-11-27T13:34:04.950Z"
+  "notes": "Chữ to hơn để dễ chép bài: cỡ chữ mặc định 25 → 30 (máy đang để 25 tự lên 30). Số trên trục hình vẽ to và đậm hơn, lưới hình đậm hơn. Sửa lỗi mép trang có thể xén chóp ngoặc lớn khi công thức nhiều dòng bị tách trang.",
+  "publishedAt": "2026-11-27T15:12:27.960Z"
 }
