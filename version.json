@@ -1,0 +1,12 @@
+{
+  "app": "eink-math-pager",
+  "version": "1.1.0",
+  "versionCode": 10100,
+  "apk": {
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.1.0/EInkToan-1.1.0.apk",
+    "sha256": "86e80daf758fa0c4bb9f223bbee2fb769aa1359fe1a649e6417e2d70908fdf3c",
+    "size": 4697546
+  },
+  "notes": "Bản đầu tiên có tự cập nhật: mỗi lần mở app tự đối chiếu phiên bản và tải bản mới. Prompt Claude mới (giải đúng thứ tự câu, không chép đề). Định dạng XTCH/XTC/BMP/JPG, tự tìm máy đọc trong mạng Wi-Fi.",
+  "publishedAt": "2026-11-27T09:14:15.972Z"
+}
