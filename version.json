@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.2.3",
-  "versionCode": 10203,
+  "version": "1.2.4",
+  "versionCode": 10204,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.3/EInkToan-1.2.3.apk",
-    "sha256": "598c45553f6fb766703f61403581fe0faac7d95b9dae704b5554f20a3339f647",
-    "size": 4719862
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.2.4/EInkToan-1.2.4.apk",
+    "sha256": "571dfac62cb39999cdbc08ffc60cd1e312275d089625b99d049f6abe609ce47d",
+    "size": 4720022
   },
-  "notes": "Chữ to hơn để dễ chép bài: cỡ chữ mặc định 25 → 30 (máy đang để 25 tự lên 30). Số trên trục hình vẽ to và đậm hơn, lưới hình đậm hơn. Sửa lỗi mép trang có thể xén chóp ngoặc lớn khi công thức nhiều dòng bị tách trang.",
-  "publishedAt": "2026-11-27T15:12:27.960Z"
+  "notes": "Trang vừa khít máy đọc dpReader (Metalio 4 Plus): khi đã nhận diện máy dpReader, app dựng trang khổ 604×1072 — đúng vùng ảnh máy hiển thị 1:1 (đo bằng ảnh kiểm tra trên máy thật). Trước đây trang 684×1216 bị máy co còn khoảng 88% bằng cách bỏ bớt hàng/cột điểm ảnh nên chữ nhỏ và nét không đều. Giờ chữ hiện đúng cỡ đã chọn (to hơn khoảng 13%) và sắc nét; số trang tăng khoảng 25–30%. Máy đọc khác giữ khổ 684×1216.",
+  "publishedAt": "2026-11-28T04:00:53.980Z"
 }
