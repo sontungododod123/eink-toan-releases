@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.3.4",
-  "versionCode": 10304,
+  "version": "1.3.5",
+  "versionCode": 10305,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.4/EInkToan-1.3.4.apk",
-    "sha256": "5250816961499c13160c73aa3a5035e60f1bc6c5681bbb70a303e79a7aae4314",
-    "size": 4726658
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.5/EInkToan-1.3.5.apk",
+    "sha256": "7dbe9c55d90e1d0bd034ec44307dcaf3dbd2241fc36d8c8a0a632b07d84fdb7b",
+    "size": 4727714
   },
-  "notes": "Hình vẽ thoáng như trước: nhãn đường chỉ ghi tên ngắn (CML cho vay, U₁…), không ghi phương trình lên hình; điểm vẫn kèm tọa độ, vẫn không lập bảng tọa độ. Câu trắc nghiệm chỉ ghi 1A, 2B, 3C (không chép phương án, không lý do). Sửa lỗi nhãn trên hình che mất chấm điểm. Bấm lại nút Copy prompt để dùng prompt mới.",
-  "publishedAt": "2026-11-28T19:34:30.131Z"
+  "notes": "Phân số dài (vd. tỷ trọng danh mục tiếp xúc) giờ hiện đủ MỘT phân số với tử và mẫu đã thay số, chữ giữ nguyên cỡ: mẫu số quá rộng được xếp 2 dòng ngay trong phân số thay vì co nhỏ. Prompt mới bảo Claude trình bày y như bài viết tay, không tách Tử số/Mẫu số vì màn hình hẹp. Bấm lại nút Copy prompt để dùng prompt mới.",
+  "publishedAt": "2026-11-28T20:05:37.393Z"
 }
