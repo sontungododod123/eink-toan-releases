@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.3.0",
-  "versionCode": 10300,
+  "version": "1.3.1",
+  "versionCode": 10301,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.0/EInkToan-1.3.0.apk",
-    "sha256": "9e9f474d839061858ef7f4b2b0ca99762e0dcacdaf88f8dd42b6a7bcc97b5c62",
-    "size": 4722698
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.1/EInkToan-1.3.1.apk",
+    "sha256": "d35b3ca5fc3467d531725a263e6dffe7d04a6da1789924e695ca3d8f92e48391",
+    "size": 4723370
   },
-  "notes": "Giao diện mới gọn hơn: tab Chép bài chỉ còn 2 bước lớn ở đầu màn hình — (1) Copy prompt & mở Claude, (2) DÁN & GỬI SANG METALIO: một chạm là dán, xuất trang và gửi sang máy đọc (lần đầu app tự tìm máy). Tiến độ gửi hiện ngay dưới nút. Các chỉnh cỡ chữ, định dạng, máy đọc, cập nhật chuyển sang tab Cài đặt — không phải cuộn tìm nữa.",
-  "publishedAt": "2026-11-28T10:31:41.066Z"
+  "notes": "Sửa lỗi chia trang khi giãn dòng nhỏ (1.2–1.3): trước đây danh sách dài bị cắt ngang giữa dòng chữ và tiêu đề 'Câu 2' đứng trơ một trang. Nay app cắt đúng khe trắng giữa hai dòng, không xén đuôi chữ hay dấu thanh. Prompt cho Claude: không viết công thức tổng quát nữa, mỗi ý chỉ gồm câu dẫn ngắn, phép tính đã thay số và kết luận — bấm lại 'Copy prompt' để dùng prompt mới.",
+  "publishedAt": "2026-11-28T13:23:40.314Z"
 }
