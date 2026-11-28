@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.3.2",
-  "versionCode": 10302,
+  "version": "1.3.3",
+  "versionCode": 10303,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.2/EInkToan-1.3.2.apk",
-    "sha256": "5dfd8a9bb7354fb3dbe20f39f8dae589bf442fe5a26bd644710f25b1112cbf86",
-    "size": 4725478
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.3/EInkToan-1.3.3.apk",
+    "sha256": "3c3f9089b3c647bd44272e6d44eb203f248bf9500220beed175eab986e2e477e",
+    "size": 4726594
   },
-  "notes": "Prompt cho Claude an toàn hơn: đề mờ, bị cắt, số đọc được hai cách hay thiếu dữ kiện thì Claude KHÔNG đoán mà chỉ trả khối 'CẦN XEM LẠI ĐỀ' liệt kê từng chỗ cần xem; app nhận ra, cảnh báo ngay trên điện thoại và không gửi bản báo cáo đó sang máy đọc. Câu trả lời bắt đầu ngay bằng Câu 1, không còn chữ thừa ngoài bài làm; Claude tự kiểm tra lại phép tính trước khi trả lời. Kết luận đổi cách dẫn (Do đó, Như vậy, Suy ra…), 'Vậy' tối đa 2 lần cả bài. Bấm lại 'Copy prompt' để dùng prompt mới.",
-  "publishedAt": "2026-11-28T14:26:15.154Z"
+  "notes": "Hình vẽ gọn hơn, không phải chép bảng: tọa độ điểm ghi ngay trên nhãn (vd. O (20,15; 16,16)), mỗi đường ghi tên và phương trình (vd. CAL: E = 0,05 + 0,5538σ). Chỉ lập bảng khi điểm chưa được tính trong lời giải (vd. đường cơ hội đầu tư: 4–5 dòng và MVP). Bỏ dòng \"Trục hoành…, trục tung…\" và bảng đường đẳng dụng. App đặt nhãn trên hình thông minh hơn: không đè nhau, không che đường, điểm sát nhau có đường dẫn nối về đúng điểm. Nhớ bấm lại \"Copy prompt\" khi mở chat Claude mới.",
+  "publishedAt": "2026-11-28T17:41:02.430Z"
 }
