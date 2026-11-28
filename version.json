@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.3.1",
-  "versionCode": 10301,
+  "version": "1.3.2",
+  "versionCode": 10302,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.1/EInkToan-1.3.1.apk",
-    "sha256": "d35b3ca5fc3467d531725a263e6dffe7d04a6da1789924e695ca3d8f92e48391",
-    "size": 4723370
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.2/EInkToan-1.3.2.apk",
+    "sha256": "5dfd8a9bb7354fb3dbe20f39f8dae589bf442fe5a26bd644710f25b1112cbf86",
+    "size": 4725478
   },
-  "notes": "Sửa lỗi chia trang khi giãn dòng nhỏ (1.2–1.3): trước đây danh sách dài bị cắt ngang giữa dòng chữ và tiêu đề 'Câu 2' đứng trơ một trang. Nay app cắt đúng khe trắng giữa hai dòng, không xén đuôi chữ hay dấu thanh. Prompt cho Claude: không viết công thức tổng quát nữa, mỗi ý chỉ gồm câu dẫn ngắn, phép tính đã thay số và kết luận — bấm lại 'Copy prompt' để dùng prompt mới.",
-  "publishedAt": "2026-11-28T13:23:40.314Z"
+  "notes": "Prompt cho Claude an toàn hơn: đề mờ, bị cắt, số đọc được hai cách hay thiếu dữ kiện thì Claude KHÔNG đoán mà chỉ trả khối 'CẦN XEM LẠI ĐỀ' liệt kê từng chỗ cần xem; app nhận ra, cảnh báo ngay trên điện thoại và không gửi bản báo cáo đó sang máy đọc. Câu trả lời bắt đầu ngay bằng Câu 1, không còn chữ thừa ngoài bài làm; Claude tự kiểm tra lại phép tính trước khi trả lời. Kết luận đổi cách dẫn (Do đó, Như vậy, Suy ra…), 'Vậy' tối đa 2 lần cả bài. Bấm lại 'Copy prompt' để dùng prompt mới.",
+  "publishedAt": "2026-11-28T14:26:15.154Z"
 }
