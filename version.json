@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.3.6",
-  "versionCode": 10306,
+  "version": "1.3.7",
+  "versionCode": 10307,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.6/EInkToan-1.3.6.apk",
-    "sha256": "e987662b9a34ae7616d433f627a68476009742fa0adc2c38efe0a57b8ca2028f",
-    "size": 4729094
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.7/EInkToan-1.3.7.apk",
+    "sha256": "836f03492bbffd1f435f9f97c93d4a8841e1973fd804ff81a7f784193394be78",
+    "size": 4729230
   },
-  "notes": "Sửa lỗi hiển thị công thức: hàng phương sai/lợi nhuận dài không còn bị co nhỏ mà xuống hàng tại dấu + ngay dưới dấu =; căn bậc hai dài cũng xếp dòng; phân số ngắn như hệ số S giữ nguyên; công thức không còn xuống dòng ngay sau dấu nhân hay giữa cặp ngoặc. Hình vẽ: nhãn đường luôn nằm sát đúng đường của nó và không đè lên trục.",
-  "publishedAt": "2026-11-28T20:39:41.449Z"
+  "notes": "Chuẩn bị cho đề TCDNNC và QT DMĐT: số thập phân hiện liền 0,05 (không còn 0, 05); ô bảng không bẻ đôi con số; bảng Duration 5 cột hiện đủ; công thức dài có phân số (tổng PV dòng tiền, DDM nhiều giai đoạn) xuống dòng không còn dính nhau. Prompt mới: bảng tối đa 5 cột, số liệu nhiều năm xếp mỗi năm một dòng. Bấm lại nút Copy prompt để dùng prompt mới.",
+  "publishedAt": "2026-11-28T20:53:07.234Z"
 }
