@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.4.0",
-  "versionCode": 10400,
+  "version": "1.5.0",
+  "versionCode": 10500,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.4.0/EInkToan-1.4.0.apk",
-    "sha256": "8254a901b90a6fce9c892459d0505bdcde29f3c137f24809c8d747be5966de94",
-    "size": 4786926
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.5.0/EInkToan-1.5.0.apk",
+    "sha256": "aa76c94b540c41fcd1d462973bfa0aa145b26978095210166086f662fda51b9d",
+    "size": 4863830
   },
-  "notes": "Giao diện mới hoàn toàn: nút DÁN & GỬI hiện tiến độ ngay trên mặt nút (dựng trang → xuất → gửi), xong báo ✓ xanh, lỗi báo ✗ đỏ (kể cả khi bài có công thức lỗi, để bạn kiểm tra trước khi chép). Thanh tab chuyển xuống đáy màn hình cho dễ bấm một tay. Khi xuất hiện sẵn khung các trang; ảnh phóng to bay ra từ ảnh nhỏ, vuốt theo ngón tay, chạm để xem 1:1. Thông báo có biểu tượng, chạm để tắt; rung nhẹ khi bấm. Cài đặt → Giao diện: chọn Sáng/Tối/Tự động và có công tắc tắt hiệu ứng. Trang E-Ink gửi sang máy đọc không thay đổi.",
-  "publishedAt": "2026-11-29T10:24:57.846Z"
+  "notes": "Giao diện & chuyển động 1.5.0: 3 mức hiệu ứng (Tối giản / Đầy đủ / Cực đại), nút Dán & Gửi morph SVG kèm sóng mực tiến độ, máy bay giấy bay tới máy đọc & nháy làm tươi E-Ink khi gửi xong, xem trước trang E-Ink thu nhỏ tức thì cạnh thanh trượt, cử chỉ phóng và vuốt xuống đóng ảnh có vật lý, thông báo viên nang Dynamic Island và nền giấy mực WebGL.",
+  "publishedAt": "2026-11-29T21:38:22.065Z"
 }
