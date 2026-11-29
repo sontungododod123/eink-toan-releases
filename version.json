@@ -1,12 +1,12 @@
 {
   "app": "eink-math-pager",
-  "version": "1.3.7",
-  "versionCode": 10307,
+  "version": "1.4.0",
+  "versionCode": 10400,
   "apk": {
-    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.3.7/EInkToan-1.3.7.apk",
-    "sha256": "836f03492bbffd1f435f9f97c93d4a8841e1973fd804ff81a7f784193394be78",
-    "size": 4729230
+    "url": "https://github.com/sontungododod123/eink-toan-releases/releases/download/v1.4.0/EInkToan-1.4.0.apk",
+    "sha256": "8254a901b90a6fce9c892459d0505bdcde29f3c137f24809c8d747be5966de94",
+    "size": 4786926
   },
-  "notes": "Chuẩn bị cho đề TCDNNC và QT DMĐT: số thập phân hiện liền 0,05 (không còn 0, 05); ô bảng không bẻ đôi con số; bảng Duration 5 cột hiện đủ; công thức dài có phân số (tổng PV dòng tiền, DDM nhiều giai đoạn) xuống dòng không còn dính nhau. Prompt mới: bảng tối đa 5 cột, số liệu nhiều năm xếp mỗi năm một dòng. Bấm lại nút Copy prompt để dùng prompt mới.",
-  "publishedAt": "2026-11-28T20:53:07.234Z"
+  "notes": "Giao diện mới hoàn toàn: nút DÁN & GỬI hiện tiến độ ngay trên mặt nút (dựng trang → xuất → gửi), xong báo ✓ xanh, lỗi báo ✗ đỏ (kể cả khi bài có công thức lỗi, để bạn kiểm tra trước khi chép). Thanh tab chuyển xuống đáy màn hình cho dễ bấm một tay. Khi xuất hiện sẵn khung các trang; ảnh phóng to bay ra từ ảnh nhỏ, vuốt theo ngón tay, chạm để xem 1:1. Thông báo có biểu tượng, chạm để tắt; rung nhẹ khi bấm. Cài đặt → Giao diện: chọn Sáng/Tối/Tự động và có công tắc tắt hiệu ứng. Trang E-Ink gửi sang máy đọc không thay đổi.",
+  "publishedAt": "2026-11-29T10:24:57.846Z"
 }
